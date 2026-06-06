@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrowPath AI 员工成长平台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">G</div>
+        <div>
+          <h1>GrowPath AI</h1>
+          <p>员工培训与能力发展平台</p>
+        </div>
+      </div>
+
+      <section class="profile">
+        <p class="eyebrow">成长档案</p>
+        <h2>林晓 · HR 专员</h2>
+        <div class="profile-grid">
+          <span>目标岗位</span><strong>培训主管</strong>
+          <span>绩效等级</span><strong>B+</strong>
+          <span>发展周期</span><strong>90 天</strong>
+          <span>当前进度</span><strong>56%</strong>
+        </div>
+      </section>
+
+      <section class="ai-note">
+        <p class="eyebrow">AI 诊断</p>
+        <p>员工执行力和沟通表达较好，但在培训需求分析、课程设计和数据评估方面仍有明显差距。建议采用“课程学习 + 工作实践 + 主管反馈”的成长闭环。</p>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">员工视角</p>
+          <h2>我的个性化成长路径</h2>
+        </div>
+        <div class="view-toggle" aria-label="视角切换">
+          <button class="active">员工</button>
+          <button>HR</button>
+        </div>
+      </header>
+
+      <section class="hero-panel">
+        <div>
+          <p class="eyebrow">成长 GPS</p>
+          <h3>从 HR 专员到培训主管</h3>
+          <p>系统根据岗位能力模型、绩效反馈和职业目标，生成 90 天能力提升计划。</p>
+        </div>
+        <div class="progress-ring" aria-label="晋升准备度 76%">
+          <span>76%</span>
+          <small>晋升准备度</small>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel radar-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">能力模型</p>
+              <h3>当前能力 vs 目标岗位</h3>
+            </div>
+            <span class="pill">差距诊断</span>
+          </div>
+          <canvas id="radarChart" width="420" height="320" aria-label="能力雷达图"></canvas>
+          <div class="legend">
+            <span><i class="current"></i>当前能力</span>
+            <span><i class="target"></i>目标要求</span>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">培训需求分析</p>
+              <h3>优先补强能力</h3>
+            </div>
+          </div>
+          <div class="gap-list">
+            <div class="gap-item high">
+              <strong>培训需求分析</strong>
+              <span>差距 23 分</span>
+              <div class="bar"><b style="width: 74%"></b></div>
+            </div>
+            <div class="gap-item high">
+              <strong>数据评估</strong>
+              <span>差距 22 分</span>
+              <div class="bar"><b style="width: 70%"></b></div>
+            </div>
+            <div class="gap-item">
+              <strong>课程设计</strong>
+              <span>差距 18 分</span>
+              <div class="bar"><b style="width: 58%"></b></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel wide">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">AI 学习路径</p>
+              <h3>90 天成长路线</h3>
+            </div>
+            <span class="pill">学习迁移</span>
+          </div>
+          <div class="timeline">
+            <div class="step done">
+              <span>01</span>
+              <h4>诊断期</h4>
+              <p>复盘绩效反馈，确认目标岗位能力要求。</p>
+            </div>
+            <div class="step active">
+              <span>02</span>
+              <h4>补强期</h4>
+              <p>学习培训需求访谈、课程设计和数据分析。</p>
+            </div>
+            <div class="step">
+              <span>03</span>
+              <h4>实践期</h4>
+              <p>完成一次部门培训需求调研并设计课程大纲。</p>
+            </div>
+            <div class="step">
+              <span>04</span>
+              <h4>评估期</h4>
+              <p>用问卷、测验、主管观察追踪培训效果。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">课程推荐</p>
+              <h3>本周建议学习</h3>
+            </div>
+          </div>
+          <div class="course-list">
+            <div class="course-card">
+              <span>视频课 · 5 天</span>
+              <h4>培训需求访谈技巧</h4>
+              <p>推荐原因：补足需求分析差距，提升业务访谈能力。</p>
+            </div>
+            <div class="course-card">
+              <span>情景模拟 · 3 天</span>
+              <h4>课程设计基础</h4>
+              <p>推荐原因：帮助把岗位知识转化为可交付课程。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">实践任务</p>
+              <h3>把学习迁移到工作</h3>
+            </div>
+          </div>
+          <ul class="task-list">
+            <li><input type="checkbox" checked> 设计一份培训需求问卷</li>
+            <li><input type="checkbox"> 访谈 3 位业务主管</li>
+            <li><input type="checkbox"> 制作 15 分钟微课大纲</li>
+            <li><input type="checkbox"> 提交培训效果评估报告</li>
+          </ul>
+        </article>
+
+        <article class="panel wide">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">培训效果评估</p>
+              <h3>Kirkpatrick 四层追踪</h3>
+            </div>
+          </div>
+          <div class="metrics">
+            <div><strong>88%</strong><span>反应层满意度</span></div>
+            <div><strong>91%</strong><span>学习测验通过率</span></div>
+            <div><strong>68%</strong><span>行为应用进度</span></div>
+            <div><strong>12%</strong><span>项目质量提升</span></div>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
